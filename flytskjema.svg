@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="660" viewBox="0 100 1400 660">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e2026"/></marker></defs>
+<rect y="100" width="1400" height="660" fill="#ffffff"/>
+<ellipse cx="700" cy="150" rx="150.0" ry="32.0" fill="#2b3f6b"/>
+<text x="700" y="145.41" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Start: besøkende</text>
+<text x="700" y="166.66" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#ffffff">åpner nettsiden</text>
+<polyline points="700,182 700,232" fill="none" stroke="#1e2026" stroke-width="2"  marker-end="url(#a)"/>
+<rect x="550.0" y="234.0" width="300" height="62" rx="10" fill="#2b3f6b" stroke="#2b3f6b" stroke-width="2"/>
+<text x="700" y="260.41" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#ffffff">Forside</text>
+<text x="700" y="281.66" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#ffffff">index.html</text>
+<polyline points="700,296 700,340" fill="none" stroke="#1e2026" stroke-width="2"  marker-end="url(#a)"/>
+<polygon points="700,342.0 830.0,400 700,458.0 570.0,400" fill="#fff6d9" stroke="#1e2026" stroke-width="2"/>
+<text x="700" y="395.40999999999997" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">Velg side</text>
+<text x="700" y="416.65999999999997" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">i menyen</text>
+<polyline points="700,458 700,500" fill="none" stroke="#1e2026" stroke-width="2"  />
+<polyline points="230,500 1170,500" fill="none" stroke="#1e2026" stroke-width="2"  />
+<polyline points="230,500 230,540" fill="none" stroke="#1e2026" stroke-width="2"  marker-end="url(#a)"/>
+<rect x="115.0" y="542.0" width="230" height="66" rx="10" fill="#e4e8ef" stroke="#1e2026" stroke-width="2"/>
+<text x="230" y="570.4100000000001" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">Teknologi-</text>
+<text x="230" y="591.6600000000001" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">forståelse</text>
+<polyline points="560,500 560,540" fill="none" stroke="#1e2026" stroke-width="2"  marker-end="url(#a)"/>
+<rect x="445.0" y="542.0" width="230" height="66" rx="10" fill="#e4e8ef" stroke="#1e2026" stroke-width="2"/>
+<text x="560" y="570.4100000000001" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">Konsept-</text>
+<text x="560" y="591.6600000000001" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">utvikling</text>
+<polyline points="840,500 840,540" fill="none" stroke="#1e2026" stroke-width="2"  marker-end="url(#a)"/>
+<rect x="725.0" y="542.0" width="230" height="66" rx="10" fill="#e4e8ef" stroke="#1e2026" stroke-width="2"/>
+<text x="840" y="580.95" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">Produksjon</text>
+<polyline points="1170,500 1170,540" fill="none" stroke="#1e2026" stroke-width="2"  marker-end="url(#a)"/>
+<rect x="1055.0" y="542.0" width="230" height="66" rx="10" fill="#e4e8ef" stroke="#1e2026" stroke-width="2"/>
+<text x="1170" y="580.95" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">Norsk</text>
+<polyline points="230,608 230,640" fill="none" stroke="#1e2026" stroke-width="2"  />
+<polyline points="120,640 340,640" fill="none" stroke="#1e2026" stroke-width="2"  />
+<polyline points="120,640 120,672" fill="none" stroke="#1e2026" stroke-width="2"  marker-end="url(#a)"/>
+<rect x="20.0" y="676.0" width="200" height="72" rx="10" fill="#ffffff" stroke="#1e2026" stroke-width="2"/>
+<text x="120" y="717.95" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">Nettverkskart</text>
+<polyline points="340,640 340,672" fill="none" stroke="#1e2026" stroke-width="2"  marker-end="url(#a)"/>
+<rect x="240.0" y="676.0" width="200" height="72" rx="10" fill="#ffffff" stroke="#1e2026" stroke-width="2"/>
+<text x="340" y="707.4100000000001" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">Datamaskinens</text>
+<text x="340" y="728.6600000000001" text-anchor="middle" font-family="Inter, DejaVu Sans, sans-serif" font-size="17" font-weight="500" fill="#1e2026">komponenter</text>
+<polyline points="1285,575 1340,575 1340,265 850,265" fill="none" stroke="#1e2026" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<text x="1330" y="420" text-anchor="end" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#4b4e56">Menyen på alle sider</text>
+<text x="1330" y="440" text-anchor="end" font-family="Inter, DejaVu Sans, sans-serif" font-size="15" fill="#4b4e56">fører tilbake til forsiden</text>
+</svg>
